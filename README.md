@@ -36,15 +36,6 @@ The screen features three main modes:
 
 ---
 
-## Schematic & Wiring
-
-The full electrical schematic is created in KiCad. Included in this repository:
-- KiCad Schematic source: [`mini_arcade.kicad_sch`](mini_arcade.kicad_sch)
-- Printable PDF schematic: [`mini_arcade_schematic.pdf`](mini_arcade_schematic.pdf)
-
-### Circuit Schematic Diagram
-![Mini Arcade Circuit Schematic Diagram](images/schematic.svg)
-*Complete KiCad circuit schematic showing ESP32 pinouts, SPI TFT connections, button inputs, buzzer, and power lines.*
 
 ---
 
