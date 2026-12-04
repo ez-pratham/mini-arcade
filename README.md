@@ -41,7 +41,7 @@ This is to be done on perf board via soldiering components on the perf board so 
 
 ## Firmware Setup (Arduino IDE)
 
-The main Arduino firmware file is [`mini_arcade.ino`](mini_arcade.ino) (or [`sketch.ino`](sketch.ino)).
+The main Arduino firmware file is [`mini_arcade.ino`](mini_arcade.ino)
 
 1. Install Arduino IDE (version 2.x recommended).
 2. Add ESP32 board support via **Preferences -> Additional Boards Manager URLs**:
