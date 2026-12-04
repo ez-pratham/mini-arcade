@@ -15,7 +15,7 @@ Designed to be built on a breadboard or perfboard using through-hole parts and j
 
 ### Circuit Layout & Controls
 ![Circuit Layout & Controls](images/simulation_setup.jpg)
-*ESP32 DevKit wired with the 3.2" ILI9341 TFT display, 5 tactile buttons, buzzer, and WS2812B NeoPixel.*
+*ESP32 DevKit wired with the 3.2" ILI9341 TFT display, 5 tactile buttons and buzzer.*
 
 ### Boot Splash Screen
 ![Boot Splash Screen](images/splash_screen.jpg)
