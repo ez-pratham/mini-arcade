@@ -35,7 +35,7 @@ The screen features three main modes:
 - **Cyber 777 Slots**: 3-reel slot machine with animated spinning reels, staged suspense stops, and jackpot paytable.
 
 ---
-
+This is to be done on perf board via soldiering components on the perf board so their is no kicad pcb design file here  
 
 ---
 
